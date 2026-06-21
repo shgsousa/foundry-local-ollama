@@ -1,0 +1,13 @@
+server:
+  host: localhost
+  port: 11545
+
+foundry_local:
+  # Adjust this to your Foundry Local endpoint
+  # Default port is 11454 (use 'foundry server status' to check)
+  api_url: http://localhost:11454
+  timeout: 300
+  models_refresh_interval: 300  # Refresh model list every 5 minutes
+
+logging:
+  level: INFO
