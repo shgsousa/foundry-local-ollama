@@ -12,7 +12,7 @@ class ServerConfig(BaseSettings):
     """Server configuration"""
 
     host: str = Field(default="localhost", description="Server host")
-    port: int = Field(default=11545, description="Server port")
+    port: int = Field(default=11434, description="Server port")
 
 
 class FoundryLocalConfig(BaseSettings):

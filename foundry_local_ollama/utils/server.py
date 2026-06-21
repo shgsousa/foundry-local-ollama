@@ -55,7 +55,7 @@ def format_size_mb(size_mb: Optional[float]) -> str:
         return f"{size_gb:.1f} GB"
 
 
-def check_server_running(host: str = "http://127.0.0.1:11545", timeout: int = 2) -> bool:
+def check_server_running(host: str = "http://127.0.0.1:11434", timeout: int = 2) -> bool:
     """Check if the flollama server is running"""
     try:
         response = httpx.get(f"{host}/health", timeout=timeout)

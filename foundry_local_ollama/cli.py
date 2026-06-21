@@ -12,7 +12,7 @@ from foundry_local_ollama.utils.server import get_foundry_manager, get_model_inf
 console = Console()
 
 def get_client():
-    host = os.getenv('OLLAMA_HOST', 'http://localhost:11545')
+    host = os.getenv('OLLAMA_HOST', 'http://localhost:11434')
     return OpenAI(api_key='ollama', base_url=host)
 
 @click.group()
@@ -22,7 +22,7 @@ def cli():
 
 @cli.command(name='serve')
 @click.option('--host', default='localhost', help='Host to bind to')
-@click.option('--port', default=11545, help='Port to bind to')
+@click.option('--port', default=11434, help='Port to bind to')
 def serve(host, port):
     """Start the Foundry Local Ollama server"""
     from foundry_local_ollama.__main__ import main as start_server

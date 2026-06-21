@@ -1,6 +1,6 @@
 # Foundry Local Ollama
 
-An OpenAI-compatible API server that uses Microsoft Foundry Local as the backend, providing an Ollama-like experience on localhost:11545.
+An OpenAI-compatible API server that uses Microsoft Foundry Local as the backend, providing an Ollama-like experience on localhost:11434.
 
 ## Features
 
@@ -43,7 +43,7 @@ Create a `config.yaml` file:
 ```yaml
 server:
   host: localhost
-  port: 11545
+  port: 11434
 
 foundry_local:
   api_url: http://localhost:11454  # Auto-detected if using --auto-start-foundry
@@ -104,7 +104,7 @@ See [CLI Documentation](docs/CLI.md) for complete CLI guide.
 from openai import OpenAI
 
 client = OpenAI(
-    base_url="http://localhost:11545/v1",
+    base_url="http://localhost:11434/v1",
     api_key="not-needed"  # Foundry Local doesn't require API key
 )
 
@@ -151,7 +151,7 @@ flollama show phi-3-mini
          │ HTTP (OpenAI format)
          ▼
 ┌─────────────────────────────┐
-│   FastAPI Server :11545     │
+│   FastAPI Server :11434     │
 │  ┌─────────────────────┐   │
 │  │ OpenAI API Endpoints│   │
 │  └──────────┬──────────┘   │

@@ -1,6 +1,6 @@
 server:
   host: localhost
-  port: 11545
+  port: 11434
 
 foundry_local:
   # Adjust this to your Foundry Local endpoint

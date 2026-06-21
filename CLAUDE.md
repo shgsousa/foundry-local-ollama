@@ -43,7 +43,7 @@ This project is an OpenAI-compatible HTTP proxy that sits in front of **Microsof
 
 ```
 OpenAI client / flollama CLI
-    → FastAPI server :11545 (foundry_local_ollama/api/app.py)
+    → FastAPI server :11434 (foundry_local_ollama/api/app.py)
     → FoundryLocalClient (foundry_local_ollama/foundry/client.py)
     → Foundry Local SDK / HTTP API :11454
     → Microsoft Foundry Local (local model runtime)
@@ -75,10 +75,10 @@ OpenAI client / flollama CLI
 
 Config is loaded from (in priority order): explicit path → `config.yaml` / `config.yml` in CWD → `~/.foundry-local-ollama/config.yaml` → defaults.
 
-Environment variables override file config using the pattern `FOUNDRY_OLLAMA_<SECTION>__<KEY>` (e.g., `FOUNDRY_OLLAMA_SERVER__PORT=11545`).
+Environment variables override file config using the pattern `FOUNDRY_OLLAMA_<SECTION>__<KEY>` (e.g., `FOUNDRY_OLLAMA_SERVER__PORT=11434`).
 
 Key defaults:
-- Server: `localhost:11545`
+- Server: `localhost:11434`
 - Foundry Local backend: `http://localhost:11454`
 - Request timeout: 300s
 - `OLLAMA_HOST` env var overrides the server URL for the `flollama` CLI client

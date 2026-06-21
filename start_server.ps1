@@ -8,7 +8,7 @@ Write-Host ""
 
 # Check if server is running
 try {
-    $response = Invoke-WebRequest -Uri "http://127.0.0.1:11545/health" -TimeoutSec 2 -ErrorAction SilentlyContinue
+    $response = Invoke-WebRequest -Uri "http://127.0.0.1:11434/health" -TimeoutSec 2 -ErrorAction SilentlyContinue
     if ($response.StatusCode -eq 200) {
         Write-Host "[OK] Server is already running!" -ForegroundColor Green
         Write-Host ""

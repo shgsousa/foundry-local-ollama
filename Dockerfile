@@ -10,7 +10,7 @@ RUN pip install --no-cache-dir -e .
 COPY . .
 
 # Expose port
-EXPOSE 11545
+EXPOSE 11434
 
 # Run server
 CMD ["python", "-m", "foundry_local_ollama"]

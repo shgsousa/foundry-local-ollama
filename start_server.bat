@@ -7,7 +7,7 @@ echo ========================================
 echo.
 
 REM Check if server is running
-curl -s http://127.0.0.1:11545/health >nul 2>&1
+curl -s http://127.0.0.1:11434/health >nul 2>&1
 if %errorlevel% == 0 (
     echo [OK] Server is already running!
     echo.
